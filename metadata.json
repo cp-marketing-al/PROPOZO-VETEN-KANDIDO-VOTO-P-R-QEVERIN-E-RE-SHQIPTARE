@@ -1,0 +1,8 @@
+{
+  "name": "Voto për Shqipërinë e Re",
+  "description": "Propozo veten. Kandido me dijen tënde. Nga historia jote te vota e popullit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
